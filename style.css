@@ -1,0 +1,16 @@
+li{
+    margin-bottom: 10px;
+}
+li button{
+    margin-left: 12px;
+    padding: 5px 12px;
+    cursor : pointer;
+}
+li span{
+    margin-left: 12px;
+}
+li button:last-child{
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
